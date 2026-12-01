@@ -1,0 +1,13 @@
+import os
+
+INTERFACE = os.getenv("TSHARK_INTERFACE", "enp0s3")
+ATTACKER_IP = "192.168.56.102"
+TARGET_IP = "192.168.56.101"
+
+TRUST_SCORES = {
+    "ATTACK": 0.2,
+    "SUSPICIOUS": 0.5,
+    "NORMAL": 0.9,
+}
+
+BLOCK_THRESHOLD = 0.3

@@ -1,0 +1,12 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.joblib
+
+# Node / Vite
+node_modules/
+dist/
+.env
+.DS_Store

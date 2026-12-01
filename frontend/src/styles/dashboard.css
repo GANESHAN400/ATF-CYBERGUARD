@@ -1,0 +1,124 @@
+/* --- Global Theme & Background --- */
+.page {
+  padding: 40px;
+  min-height: 100vh;
+  background-color: #020617; /* Midnight Blue */
+  /* This creates the subtle "Cyber Grid" effect */
+  background-image: 
+    radial-gradient(circle at 50% 50%, #0f172a 0%, #020617 100%),
+    linear-gradient(rgba(56, 189, 248, 0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(56, 189, 248, 0.03) 1px, transparent 1px);
+  background-size: 100% 100%, 35px 35px, 35px 35px;
+  color: #f8fafc;
+  font-family: 'Inter', system-ui, sans-serif;
+  overflow-x: hidden;
+}
+
+h1 {
+  text-align: center;
+  color: #38bdf8;
+  text-transform: uppercase;
+  letter-spacing: 0.2rem;
+  margin-bottom: 30px;
+  font-weight: 800;
+  text-shadow: 0 0 20px rgba(56, 189, 248, 0.3);
+}
+
+/* --- Attractive Stats Panel --- */
+.stats {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 25px;
+  margin: 30px 0 50px 0;
+}
+
+.stat {
+  background: rgba(15, 23, 42, 0.7);
+  backdrop-filter: blur(10px); /* Glass effect */
+  padding: 20px 30px;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+  min-width: 180px;
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.stat:hover {
+  transform: translateY(-5px);
+  border-color: rgba(56, 189, 248, 0.5);
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.5);
+}
+
+/* Specific Status Colors with Neon Left Borders */
+.stat.safe { 
+  color: #22c55e; 
+  border-left: 5px solid #22c55e; 
+}
+.stat.suspicious { 
+  color: #f59e0b; 
+  border-left: 5px solid #f59e0b; 
+}
+.stat.attack { 
+  color: #ef4444; 
+  border-left: 5px solid #ef4444; 
+  font-weight: bold;
+  animation: glow-pulse-red 2s infinite;
+}
+
+@keyframes glow-pulse-red {
+  0% { box-shadow: 0 0 5px rgba(239, 68, 68, 0.2); }
+  50% { box-shadow: 0 0 20px rgba(239, 68, 68, 0.4); }
+  100% { box-shadow: 0 0 5px rgba(239, 68, 68, 0.2); }
+}
+
+/* --- Simulation Button --- */
+.button-container {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 40px;
+}
+
+.simulate-btn {
+  padding: 14px 32px;
+  background: transparent;
+  color: #38bdf8;
+  border: 2px solid #38bdf8;
+  border-radius: 50px;
+  font-weight: 700;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.simulate-btn:hover {
+  background: #38bdf8;
+  color: #020617;
+  transform: scale(1.1);
+  box-shadow: 0 0 25px rgba(56, 189, 248, 0.6);
+}
+
+/* --- The Grid --- */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 30px;
+  max-width: 1300px;
+  margin: 0 auto;
+}
+
+/* --- Bonus: Dynamic Background Glows --- */
+/* Add these divs to your HTML/JSX for a pro look */
+.bg-glow-1, .bg-glow-2 {
+  position: fixed;
+  width: 300px;
+  height: 300px;
+  filter: blur(120px);
+  z-index: -1;
+  border-radius: 50%;
+  opacity: 0.15;
+}
+
+.bg-glow-1 { top: -50px; right: -50px; background: #38bdf8; }
+.bg-glow-2 { bottom: -50px; left: -50px; background: #7c3aed; }

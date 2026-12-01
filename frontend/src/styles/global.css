@@ -1,0 +1,32 @@
+html, body, #root {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+  width: 100%;
+  background: linear-gradient(135deg, #064545, #0f172a);
+  color: #e2e8f0;
+  font-family: 'Inter', sans-serif;
+}
+
+/* 🔥 glow effect */
+body::before {
+  content: "";
+  position: fixed;
+  width: 600px;
+  height: 600px;
+  background: radial-gradient(circle, rgba(56,189,248,0.15), transparent);
+  top: -150px;
+  left: -150px;
+  z-index: -1;
+}
+
+/* 🔥 REMOVE BOX LOOK COMPLETELY */
+#root {
+  width: 100%;
+}
+
+/* 🔥 FULL WIDTH PAGE */
+.page {
+  padding: 40px;
+  width: 100%;
+}
